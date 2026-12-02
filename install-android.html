@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iKuuu加速器安卓安装教程 - APK 侧载、后台保活与省电设置</title>
+<meta name="description" content="iKuuu 加速器 Android 版安装步骤：APK 下载与未知来源授权、系统 VPN 权限授予、通知栏常驻设置，以及小米、华为、OPPO、vivo、三星各品牌 ROM 的后台保活与省电策略调整，最后给出切后台即断线与待机异常耗电两种现象的排查方向。">
+<meta name="keywords" content="安卓安装教程,APK侧载,后台保活,VPN权限,省电策略">
+<meta name="author" content="iKuuu 加速器">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0f766e">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://ikuuujiasuqi.com.cn/install-android.html">
+<link rel="alternate" hreflang="zh-CN" href="https://ikuuujiasuqi.com.cn/install-android.html">
+<link rel="alternate" hreflang="x-default" href="https://ikuuujiasuqi.com.cn/install-android.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="iKuuu 加速器">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="iKuuu加速器安卓安装教程 - APK 侧载、后台保活与省电设置">
+<meta property="og:description" content="iKuuu 加速器 Android 版安装步骤：APK 下载与未知来源授权、系统 VPN 权限授予、通知栏常驻设置，以及小米、华为、OPPO、vivo、三星各品牌 ROM 的后台保活与省电策略调整，最后给出切后台即断线与待机异常耗电两种现象的排查方向。">
+<meta property="og:url" content="https://ikuuujiasuqi.com.cn/install-android.html">
+<meta property="og:image" content="https://ikuuujiasuqi.com.cn/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="iKuuu 加速器 - 全球线路一键直连">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="iKuuu加速器安卓安装教程 - APK 侧载、后台保活与省电设置">
+<meta name="twitter:description" content="iKuuu 加速器 Android 版安装步骤：APK 下载与未知来源授权、系统 VPN 权限授予、通知栏常驻设置，以及小米、华为、OPPO、vivo、三星各品牌 ROM 的后台保活与省电策略调整，最后给出切后台即断线与待机异常耗电两种现象的排查方向。">
+<meta name="twitter:image" content="https://ikuuujiasuqi.com.cn/assets/og-cover.png">
+<meta property="article:modified_time" content="2026-11-30">
+<meta name="dateModified" content="2026-11-30">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/logo-192.png">
+<link rel="apple-touch-icon" href="assets/logo-192.png">
+<link rel="preload" href="assets/style.css" as="style">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ikuuujiasuqi.com.cn/"},{"@type":"ListItem","position":2,"name":"iKuuu加速器安卓安装教程","item":"https://ikuuujiasuqi.com.cn/install-android.html"}]},{"@type":"TechArticle","headline":"iKuuu加速器安卓安装教程","description":"iKuuu 加速器 Android 版安装步骤：APK 下载与未知来源授权、系统 VPN 权限授予、通知栏常驻设置，以及小米、华为、OPPO、vivo、三星各品牌 ROM 的后台保活与省电策略调整，最后给出切后台即断线与待机异常耗电两种现象的排查方向。","inLanguage":"zh-CN","datePublished":"2026-11-12","dateModified":"2026-11-30","mainEntityOfPage":{"@type":"WebPage","@id":"https://ikuuujiasuqi.com.cn/install-android.html"},"author":{"@type":"Organization","name":"iKuuu 加速器"},"publisher":{"@id":"https://ikuuujiasuqi.com.cn/#org"}}]}</script>
+</head>
+<body class="page-install_android">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">iK</span>
+      <span>iKuuu 加速器<small>IKUUU ACCELERATOR</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="展开导航">☰</button>
+    <nav class="nav" id="main-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="features.html">功能特性</a>
+        <a href="speed.html">线路测速</a>
+        <a href="platforms.html">支持平台</a>
+        <a href="download.html">下载中心</a>
+        <a href="guide.html" aria-current="page">使用教程</a>
+        <a href="faq.html">常见问题</a>
+        <a href="about.html">关于</a>
+        <a class="nav-cta" href="download.html">免费试用</a>
+    </nav>
+  </div>
+</header>
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="面包屑">
+      <ol><li><a href="index.html">首页</a></li><li><a href="guide.html">使用教程</a></li><li aria-current="page">iKuuu加速器安卓安装教程</li></ol>
+    </nav>
+    <h1>Android 安装与保活</h1>
+    <p class="lead">安卓端最大的问题不是装不上，而是「切出去就断」。这一页把两件事都解决。</p>
+    <div class="meta-row"><span>更新于 <b>2026-11-30</b></span><span>阅读约 <b>3 分钟</b></span><span>适用：<b>全平台</b></span></div>
+  </div>
+</section>
+<div class="wrap layout">
+  <article class="prose" id="main">
+        <h2 id="install">一、安装 APK</h2>
+        <p>在<a href="download.html">下载中心</a>下载 APK。浏览器会提示「此类文件可能有害」，这是侧载的正常提示。下载完成后在文件管理器中点击安装，系统会要求「允许来自此来源的应用」，授权后继续。</p>
+        <p>如果提示「解析包出现问题」，多半是下载不完整，重新下载即可；如果是「应用未安装」，先卸载旧版本再装。</p>
+        <h2 id="vpn">二、授予 VPN 权限</h2>
+        <p>首次连接会弹出系统 VPN 授权对话框，必须点「确定」，否则无法建立隧道。部分 ROM 会把这个对话框做成两次确认，注意不要误点取消。</p>
+        <aside class="ad ad-slot" aria-label="广告">
+          <div class="ad-inline">
+            <img src="assets/ad-square.png" alt="Clash 机场推荐广告" width="600" height="600" decoding="async">
+            <div>
+              <b>Clash 机场推荐</b>
+              <p>新用户可试用，按需付费，支持 Clash / Sing-box 订阅。</p>
+              <a class="ad-go" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="inline-install-android.html">前往了解 →</a>
+            </div>
+          </div>
+        </aside>
+        <h2 id="keepalive">三、后台保活（关键）</h2>
+        <p>Android 的省电策略会在锁屏后冻结后台进程。按品牌设置：</p>
+        <ul><li>小米 / Redmi：设置 → 应用设置 → 应用管理 → 找到客户端 → 省电策略 → 无限制；并在最近任务中下拉锁定。</li>
+        <li>华为 / 荣耀：应用启动管理 → 手动管理 → 允许自启动、关联启动、后台活动。</li>
+        <li>OPPO / vivo：电池 → 应用耗电管理 → 允许后台高耗电；i管家 → 自启动管理 → 允许。</li>
+        <li>三星：电池 → 后台使用限制 → 从「休眠应用」中移除。</li></ul>
+        <p>设置完把客户端加入「最近任务」锁定，通知栏常驻通知不要划掉——它是保活机制的一部分。</p>
+        <h2 id="issue">四、断线与耗电</h2>
+        <p>如果仍然频繁断线，检查是否开启了「智能省电」或第三方清理软件。实测中，清理类 App 是后台被杀的首要原因，其次是系统自带的「深度睡眠」。</p>
+        <p>耗电方面，加速器本身的开销很小，主要耗电来自屏幕与游戏本身。如果待机耗电异常，多半是某个应用在后台反复重连，可以在客户端的连接日志里看到。</p>
+  </article>
+        <nav class="toc" aria-label="本页目录">
+          <h2>本页目录</h2>
+          <ol>
+          <li><a href="#install">一、安装 APK</a></li>
+          <li><a href="#vpn">二、授予 VPN 权限</a></li>
+          <li><a href="#keepalive">三、后台保活（关键）</a></li>
+          <li><a href="#issue">四、断线与耗电</a></li>
+          </ol>
+        <aside class="ad ad-side" aria-label="广告">
+          <img src="assets/ad-square.png" alt="Clash 机场推荐广告" width="600" height="600" decoding="async">
+          <b>Clash 机场推荐</b>
+          <p>IEPL 专线 · 一键订阅 · 中文工单</p>
+          <a class="ad-go" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="side-install-android.html">加速器下载</a>
+        </aside>
+        </nav>
+</div>
+<div class="wrap">
+  <div class="cta-band">
+    <div>
+      <h2>先把线路跑起来，再谈优化</h2>
+      <p>下载客户端，导入订阅，30 秒内完成第一次连接。遇到问题按排查手册走，五分钟内定位。</p>
+    </div>
+    <a class="btn btn-primary" href="download.html">下载客户端</a>
+  </div>
+</div><footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">iK</span> iKuuu 加速器</div>
+        <p class="footer-note">面向中文用户的跨境网络加速技术站点：讲清链路原理、给出可复现的测速与排查方法，不做无法兑现的速度承诺。</p>
+      </div>
+        <div>
+          <h3>产品</h3>
+          <ul>
+          <li><a href="features.html">功能特性</a></li>
+          <li><a href="speed.html">线路与测速</a></li>
+          <li><a href="platforms.html">支持平台</a></li>
+          <li><a href="pricing.html">套餐与计费</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>下载与教程</h3>
+          <ul>
+          <li><a href="download.html">全平台下载</a></li>
+          <li><a href="install-windows.html">Windows 教程</a></li>
+          <li><a href="install-android.html">Android 教程</a></li>
+          <li><a href="install-ios.html">iOS / macOS 教程</a></li>
+          <li><a href="router.html">路由器部署</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>支持</h3>
+          <ul>
+          <li><a href="faq.html">常见问题</a></li>
+          <li><a href="troubleshooting.html">故障排查</a></li>
+          <li><a href="compare.html">方案对比</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 iKuuu 加速器 · 本站含广告内容，广告位已标注「广告」</span>
+      <span><a href="privacy.html">隐私政策</a> · <a href="terms.html">服务条款</a> · <a href="contact.html">联系支持</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="返回顶部">↑</button>
+
+  <!-- 全站弹窗广告：每次打开 / 刷新页面都会展示 -->
+  <div class="popup-overlay" id="popup-overlay" hidden aria-hidden="true">
+    <div class="popup-content" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <button class="popup-close" type="button" aria-label="关闭广告">&times;</button>
+      <span class="popup-ad-label">广告</span>
+      <div class="popup-stack">
+        <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-main">
+          <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+          <img class="popup-image" src="assets/ad-popup.png"
+               onerror="this.onerror=null;this.src='https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png';"
+               alt="Clash 机场推荐广告" width="900" height="1120" decoding="async" referrerpolicy="no-referrer">
+        </a>
+        <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-btn" aria-label="打开加速器下载页面">加速器下载</a></div>
+      </div>
+      <p class="popup-foot">按 <kbd>Esc</kbd> 或点击空白处关闭 · <a href="about.html#principle">广告说明</a></p>
+    </div>
+  </div>
+</body>
+</html>

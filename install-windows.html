@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iKuuu加速器 Windows 安装教程 - Win10/Win11 图文步骤与报错处理</title>
+<meta name="description" content="iKuuu 加速器 Windows 版安装全流程：下载安装包并核对 SHA-256、安装向导逐步操作、TUN 虚拟网卡驱动的安装与授权、订阅导入和批量测速、系统代理与开机自启设置，并整理 SmartScreen 蓝色拦截、杀毒软件误报、端口占用三类问题的处理办法。">
+<meta name="keywords" content="Windows安装教程,Win11加速器,TUN驱动,系统代理,开机自启">
+<meta name="author" content="iKuuu 加速器">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0f766e">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://ikuuujiasuqi.com.cn/install-windows.html">
+<link rel="alternate" hreflang="zh-CN" href="https://ikuuujiasuqi.com.cn/install-windows.html">
+<link rel="alternate" hreflang="x-default" href="https://ikuuujiasuqi.com.cn/install-windows.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="iKuuu 加速器">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="iKuuu加速器 Windows 安装教程 - Win10/Win11 图文步骤与报错处理">
+<meta property="og:description" content="iKuuu 加速器 Windows 版安装全流程：下载安装包并核对 SHA-256、安装向导逐步操作、TUN 虚拟网卡驱动的安装与授权、订阅导入和批量测速、系统代理与开机自启设置，并整理 SmartScreen 蓝色拦截、杀毒软件误报、端口占用三类问题的处理办法。">
+<meta property="og:url" content="https://ikuuujiasuqi.com.cn/install-windows.html">
+<meta property="og:image" content="https://ikuuujiasuqi.com.cn/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="iKuuu 加速器 - 全球线路一键直连">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="iKuuu加速器 Windows 安装教程 - Win10/Win11 图文步骤与报错处理">
+<meta name="twitter:description" content="iKuuu 加速器 Windows 版安装全流程：下载安装包并核对 SHA-256、安装向导逐步操作、TUN 虚拟网卡驱动的安装与授权、订阅导入和批量测速、系统代理与开机自启设置，并整理 SmartScreen 蓝色拦截、杀毒软件误报、端口占用三类问题的处理办法。">
+<meta name="twitter:image" content="https://ikuuujiasuqi.com.cn/assets/og-cover.png">
+<meta property="article:modified_time" content="2026-11-30">
+<meta name="dateModified" content="2026-11-30">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/logo-192.png">
+<link rel="apple-touch-icon" href="assets/logo-192.png">
+<link rel="preload" href="assets/style.css" as="style">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ikuuujiasuqi.com.cn/"},{"@type":"ListItem","position":2,"name":"iKuuu加速器 Windows 安装教程","item":"https://ikuuujiasuqi.com.cn/install-windows.html"}]},{"@type":"TechArticle","headline":"iKuuu加速器 Windows 安装教程","description":"iKuuu 加速器 Windows 版安装全流程：下载安装包并核对 SHA-256、安装向导逐步操作、TUN 虚拟网卡驱动的安装与授权、订阅导入和批量测速、系统代理与开机自启设置，并整理 SmartScreen 蓝色拦截、杀毒软件误报、端口占用三类问题的处理办法。","inLanguage":"zh-CN","datePublished":"2026-11-12","dateModified":"2026-11-30","mainEntityOfPage":{"@type":"WebPage","@id":"https://ikuuujiasuqi.com.cn/install-windows.html"},"author":{"@type":"Organization","name":"iKuuu 加速器"},"publisher":{"@id":"https://ikuuujiasuqi.com.cn/#org"}}]}</script>
+</head>
+<body class="page-install_windows">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">iK</span>
+      <span>iKuuu 加速器<small>IKUUU ACCELERATOR</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="展开导航">☰</button>
+    <nav class="nav" id="main-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="features.html">功能特性</a>
+        <a href="speed.html">线路测速</a>
+        <a href="platforms.html">支持平台</a>
+        <a href="download.html">下载中心</a>
+        <a href="guide.html" aria-current="page">使用教程</a>
+        <a href="faq.html">常见问题</a>
+        <a href="about.html">关于</a>
+        <a class="nav-cta" href="download.html">免费试用</a>
+    </nav>
+  </div>
+</header>
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="面包屑">
+      <ol><li><a href="index.html">首页</a></li><li><a href="guide.html">使用教程</a></li><li aria-current="page">iKuuu加速器 Windows 安装教程</li></ol>
+    </nav>
+    <h1>Windows 安装与配置</h1>
+    <p class="lead">适用于 Windows 10 1809 及以上、Windows 11 全版本。全程约 5 分钟。</p>
+    <div class="meta-row"><span>更新于 <b>2026-11-30</b></span><span>阅读约 <b>3 分钟</b></span><span>适用：<b>全平台</b></span></div>
+  </div>
+</section>
+<div class="wrap layout">
+  <article class="prose" id="main">
+        <h2 id="download">一、下载与校验</h2>
+        <p>在<a href="download.html">下载中心</a>选择 Windows 安装包。下载完成后核对 SHA-256：</p>
+        <pre><code>certutil -hashfile iKuuu-Setup-x64.exe SHA256</code></pre>
+        <p>与页面给出的值逐位比对。不一致说明下载被中断或被中间设备篡改，重新下载。</p>
+        <h2 id="install">二、运行安装向导</h2>
+        <p>双击安装包。若出现 SmartScreen 蓝色提示，点「更多信息」→「仍要运行」。选择安装目录（建议保持默认，避免中文路径），勾选「创建桌面快捷方式」，等待完成。</p>
+        <p>安装过程会请求安装虚拟网卡驱动，这是 TUN 模式的前提。拒绝安装不影响使用，但只能用系统代理模式，部分游戏无法加速。</p>
+        <aside class="ad ad-slot" aria-label="广告">
+          <div class="ad-inline">
+            <img src="assets/ad-square.png" alt="Clash 机场推荐广告" width="600" height="600" decoding="async">
+            <div>
+              <b>Clash 机场推荐</b>
+              <p>新用户可试用，按需付费，支持 Clash / Sing-box 订阅。</p>
+              <a class="ad-go" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="inline-install-windows.html">前往了解 →</a>
+            </div>
+          </div>
+        </aside>
+        <h2 id="config">三、导入订阅</h2>
+        <p>首次启动会引导登录。登录后订阅自动同步；如果是手动导入，进入「订阅 → 新建」，粘贴订阅地址并点「更新」。节点列表出现延迟数字即表示导入成功。</p>
+        <p>点「测速」可以批量刷新延迟。数字是三次探测的中位数，单次波动不用在意。</p>
+        <h2 id="mode">四、选择接管方式</h2>
+        <p><strong>系统代理</strong>：只影响遵守系统代理设置的程序，浏览器、大部分桌面软件可用，游戏通常不行。优点是无需管理员权限，冲突少。</p>
+        <p><strong>TUN 模式</strong>：接管全部流量，游戏、UWP、命令行都生效。需要管理员权限，且不能与其它 VPN 同时开启。</p>
+        <h2 id="errors">五、常见报错</h2>
+        <div class="table-wrap"><table><thead><tr><th>现象</th><th>原因</th><th>处理</th></tr></thead><tbody>
+        <tr><td>连接成功但网页打不开</td><td>DNS 未走隧道</td><td>开启「DNS 跟随代理」或手动指定 1.1.1.1</td></tr>
+        <tr><td>提示端口被占用</td><td>其它代理软件占用 7890</td><td>改端口或退出冲突软件</td></tr>
+        <tr><td>TUN 开启后全部断网</td><td>默认路由冲突</td><td>关闭其它虚拟网卡，重启客户端</td></tr>
+        <tr><td>开机不自启</td><td>计划任务被禁用</td><td>任务计划程序中启用对应条目</td></tr>
+        </tbody></table>
+  </article>
+        <nav class="toc" aria-label="本页目录">
+          <h2>本页目录</h2>
+          <ol>
+          <li><a href="#download">一、下载与校验</a></li>
+          <li><a href="#install">二、运行安装向导</a></li>
+          <li><a href="#config">三、导入订阅</a></li>
+          <li><a href="#mode">四、选择接管方式</a></li>
+          <li><a href="#errors">五、常见报错</a></li>
+          </ol>
+        <aside class="ad ad-side" aria-label="广告">
+          <img src="assets/ad-square.png" alt="Clash 机场推荐广告" width="600" height="600" decoding="async">
+          <b>Clash 机场推荐</b>
+          <p>IEPL 专线 · 一键订阅 · 中文工单</p>
+          <a class="ad-go" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="side-install-windows.html">加速器下载</a>
+        </aside>
+        </nav>
+</div>
+<div class="wrap">
+  <div class="cta-band">
+    <div>
+      <h2>先把线路跑起来，再谈优化</h2>
+      <p>下载客户端，导入订阅，30 秒内完成第一次连接。遇到问题按排查手册走，五分钟内定位。</p>
+    </div>
+    <a class="btn btn-primary" href="download.html">下载客户端</a>
+  </div>
+</div><footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">iK</span> iKuuu 加速器</div>
+        <p class="footer-note">面向中文用户的跨境网络加速技术站点：讲清链路原理、给出可复现的测速与排查方法，不做无法兑现的速度承诺。</p>
+      </div>
+        <div>
+          <h3>产品</h3>
+          <ul>
+          <li><a href="features.html">功能特性</a></li>
+          <li><a href="speed.html">线路与测速</a></li>
+          <li><a href="platforms.html">支持平台</a></li>
+          <li><a href="pricing.html">套餐与计费</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>下载与教程</h3>
+          <ul>
+          <li><a href="download.html">全平台下载</a></li>
+          <li><a href="install-windows.html">Windows 教程</a></li>
+          <li><a href="install-android.html">Android 教程</a></li>
+          <li><a href="install-ios.html">iOS / macOS 教程</a></li>
+          <li><a href="router.html">路由器部署</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>支持</h3>
+          <ul>
+          <li><a href="faq.html">常见问题</a></li>
+          <li><a href="troubleshooting.html">故障排查</a></li>
+          <li><a href="compare.html">方案对比</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 iKuuu 加速器 · 本站含广告内容，广告位已标注「广告」</span>
+      <span><a href="privacy.html">隐私政策</a> · <a href="terms.html">服务条款</a> · <a href="contact.html">联系支持</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="返回顶部">↑</button>
+
+  <!-- 全站弹窗广告：每次打开 / 刷新页面都会展示 -->
+  <div class="popup-overlay" id="popup-overlay" hidden aria-hidden="true">
+    <div class="popup-content" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <button class="popup-close" type="button" aria-label="关闭广告">&times;</button>
+      <span class="popup-ad-label">广告</span>
+      <div class="popup-stack">
+        <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-main">
+          <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+          <img class="popup-image" src="assets/ad-popup.png"
+               onerror="this.onerror=null;this.src='https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png';"
+               alt="Clash 机场推荐广告" width="900" height="1120" decoding="async" referrerpolicy="no-referrer">
+        </a>
+        <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-btn" aria-label="打开加速器下载页面">加速器下载</a></div>
+      </div>
+      <p class="popup-foot">按 <kbd>Esc</kbd> 或点击空白处关闭 · <a href="about.html#principle">广告说明</a></p>
+    </div>
+  </div>
+</body>
+</html>

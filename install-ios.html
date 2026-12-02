@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iKuuu加速器 iOS 与 macOS 安装教程 - TestFlight 与系统扩展配置</title>
+<meta name="description" content="iKuuu 加速器在 iPhone、iPad 与 Mac 上的安装方法：TestFlight 邀请的接受流程、海外 Apple ID 的准备工作、VPN 配置描述文件授权，macOS 系统扩展的开启与网络权限授予，以及「无法验证开发者」「应用已损坏」等常见系统提示的处理方式。">
+<meta name="keywords" content="iOS安装教程,TestFlight,macOS系统扩展,VPN描述文件,Apple ID">
+<meta name="author" content="iKuuu 加速器">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0f766e">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://ikuuujiasuqi.com.cn/install-ios.html">
+<link rel="alternate" hreflang="zh-CN" href="https://ikuuujiasuqi.com.cn/install-ios.html">
+<link rel="alternate" hreflang="x-default" href="https://ikuuujiasuqi.com.cn/install-ios.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="iKuuu 加速器">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="iKuuu加速器 iOS 与 macOS 安装教程 - TestFlight 与系统扩展配置">
+<meta property="og:description" content="iKuuu 加速器在 iPhone、iPad 与 Mac 上的安装方法：TestFlight 邀请的接受流程、海外 Apple ID 的准备工作、VPN 配置描述文件授权，macOS 系统扩展的开启与网络权限授予，以及「无法验证开发者」「应用已损坏」等常见系统提示的处理方式。">
+<meta property="og:url" content="https://ikuuujiasuqi.com.cn/install-ios.html">
+<meta property="og:image" content="https://ikuuujiasuqi.com.cn/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="iKuuu 加速器 - 全球线路一键直连">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="iKuuu加速器 iOS 与 macOS 安装教程 - TestFlight 与系统扩展配置">
+<meta name="twitter:description" content="iKuuu 加速器在 iPhone、iPad 与 Mac 上的安装方法：TestFlight 邀请的接受流程、海外 Apple ID 的准备工作、VPN 配置描述文件授权，macOS 系统扩展的开启与网络权限授予，以及「无法验证开发者」「应用已损坏」等常见系统提示的处理方式。">
+<meta name="twitter:image" content="https://ikuuujiasuqi.com.cn/assets/og-cover.png">
+<meta property="article:modified_time" content="2026-11-30">
+<meta name="dateModified" content="2026-11-30">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/logo-192.png">
+<link rel="apple-touch-icon" href="assets/logo-192.png">
+<link rel="preload" href="assets/style.css" as="style">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ikuuujiasuqi.com.cn/"},{"@type":"ListItem","position":2,"name":"iKuuu加速器 iOS 与 macOS 安装教程","item":"https://ikuuujiasuqi.com.cn/install-ios.html"}]},{"@type":"TechArticle","headline":"iKuuu加速器 iOS 与 macOS 安装教程","description":"iKuuu 加速器在 iPhone、iPad 与 Mac 上的安装方法：TestFlight 邀请的接受流程、海外 Apple ID 的准备工作、VPN 配置描述文件授权，macOS 系统扩展的开启与网络权限授予，以及「无法验证开发者」「应用已损坏」等常见系统提示的处理方式。","inLanguage":"zh-CN","datePublished":"2026-11-12","dateModified":"2026-11-30","mainEntityOfPage":{"@type":"WebPage","@id":"https://ikuuujiasuqi.com.cn/install-ios.html"},"author":{"@type":"Organization","name":"iKuuu 加速器"},"publisher":{"@id":"https://ikuuujiasuqi.com.cn/#org"}}]}</script>
+</head>
+<body class="page-install_ios">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">iK</span>
+      <span>iKuuu 加速器<small>IKUUU ACCELERATOR</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="展开导航">☰</button>
+    <nav class="nav" id="main-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="features.html">功能特性</a>
+        <a href="speed.html">线路测速</a>
+        <a href="platforms.html">支持平台</a>
+        <a href="download.html">下载中心</a>
+        <a href="guide.html" aria-current="page">使用教程</a>
+        <a href="faq.html">常见问题</a>
+        <a href="about.html">关于</a>
+        <a class="nav-cta" href="download.html">免费试用</a>
+    </nav>
+  </div>
+</header>
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="面包屑">
+      <ol><li><a href="index.html">首页</a></li><li><a href="guide.html">使用教程</a></li><li aria-current="page">iKuuu加速器 iOS 与 macOS 安装教程</li></ol>
+    </nav>
+    <h1>iOS 与 macOS 安装</h1>
+    <p class="lead">苹果生态的限制更多，装不上通常是账号区或描述文件的问题，不是安装包的问题。</p>
+    <div class="meta-row"><span>更新于 <b>2026-11-30</b></span><span>阅读约 <b>3 分钟</b></span><span>适用：<b>全平台</b></span></div>
+  </div>
+</section>
+<div class="wrap layout">
+  <article class="prose" id="main">
+        <h2 id="ios">一、iPhone / iPad</h2>
+        <p>iOS 客户端通过 TestFlight 分发，需要非中国大陆区 Apple ID。准备步骤：退出当前 App Store 账号 → 登录海外账号 → 打开 TestFlight 邀请链接 → 接受并安装。</p>
+        <p>安装后首次连接，系统会提示「要添加 VPN 配置」，必须允许并输入锁屏密码。若提示「无法添加 VPN 配置」，通常是已经存在一个同名的旧配置，到「设置 → 通用 → VPN 与设备管理」删除后重试。</p>
+        <h2 id="mac">二、macOS</h2>
+        <p>下载 DMG，拖入「应用程序」。首次打开若提示「无法验证开发者」，到「系统设置 → 隐私与安全性」点「仍要打开」。TUN 模式需要安装系统扩展，安装后需在「隐私与安全性」中允许，并重启一次。</p>
+        <p>Apple Silicon 机型使用通用二进制，无需 Rosetta。若出现「应用已损坏」，执行：</p>
+        <pre><code>xattr -dr com.apple.quarantine /Applications/iKuuu.app</code></pre>
+        <aside class="ad ad-slot" aria-label="广告">
+          <div class="ad-inline">
+            <img src="assets/ad-square.png" alt="Clash 机场推荐广告" width="600" height="600" decoding="async">
+            <div>
+              <b>Clash 机场推荐</b>
+              <p>新用户可试用，按需付费，支持 Clash / Sing-box 订阅。</p>
+              <a class="ad-go" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="inline-install-ios.html">前往了解 →</a>
+            </div>
+          </div>
+        </aside>
+        <h2 id="note">三、两个平台共同的注意点</h2>
+        <p>苹果系统同一时间只允许一个 VPN 配置处于活动状态，与其它 VPN 类应用互斥。另外，iOS 的低数据模式会限制后台流量，长连接场景建议关闭。</p>
+  </article>
+        <nav class="toc" aria-label="本页目录">
+          <h2>本页目录</h2>
+          <ol>
+          <li><a href="#ios">一、iPhone / iPad</a></li>
+          <li><a href="#mac">二、macOS</a></li>
+          <li><a href="#note">三、两个平台共同的注意点</a></li>
+          </ol>
+        <aside class="ad ad-side" aria-label="广告">
+          <img src="assets/ad-square.png" alt="Clash 机场推荐广告" width="600" height="600" decoding="async">
+          <b>Clash 机场推荐</b>
+          <p>IEPL 专线 · 一键订阅 · 中文工单</p>
+          <a class="ad-go" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="side-install-ios.html">加速器下载</a>
+        </aside>
+        </nav>
+</div>
+<div class="wrap">
+  <div class="cta-band">
+    <div>
+      <h2>先把线路跑起来，再谈优化</h2>
+      <p>下载客户端，导入订阅，30 秒内完成第一次连接。遇到问题按排查手册走，五分钟内定位。</p>
+    </div>
+    <a class="btn btn-primary" href="download.html">下载客户端</a>
+  </div>
+</div><footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">iK</span> iKuuu 加速器</div>
+        <p class="footer-note">面向中文用户的跨境网络加速技术站点：讲清链路原理、给出可复现的测速与排查方法，不做无法兑现的速度承诺。</p>
+      </div>
+        <div>
+          <h3>产品</h3>
+          <ul>
+          <li><a href="features.html">功能特性</a></li>
+          <li><a href="speed.html">线路与测速</a></li>
+          <li><a href="platforms.html">支持平台</a></li>
+          <li><a href="pricing.html">套餐与计费</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>下载与教程</h3>
+          <ul>
+          <li><a href="download.html">全平台下载</a></li>
+          <li><a href="install-windows.html">Windows 教程</a></li>
+          <li><a href="install-android.html">Android 教程</a></li>
+          <li><a href="install-ios.html">iOS / macOS 教程</a></li>
+          <li><a href="router.html">路由器部署</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>支持</h3>
+          <ul>
+          <li><a href="faq.html">常见问题</a></li>
+          <li><a href="troubleshooting.html">故障排查</a></li>
+          <li><a href="compare.html">方案对比</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+          </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 iKuuu 加速器 · 本站含广告内容，广告位已标注「广告」</span>
+      <span><a href="privacy.html">隐私政策</a> · <a href="terms.html">服务条款</a> · <a href="contact.html">联系支持</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="返回顶部">↑</button>
+
+  <!-- 全站弹窗广告：每次打开 / 刷新页面都会展示 -->
+  <div class="popup-overlay" id="popup-overlay" hidden aria-hidden="true">
+    <div class="popup-content" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <button class="popup-close" type="button" aria-label="关闭广告">&times;</button>
+      <span class="popup-ad-label">广告</span>
+      <div class="popup-stack">
+        <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-main">
+          <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+          <img class="popup-image" src="assets/ad-popup.png"
+               onerror="this.onerror=null;this.src='https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png';"
+               alt="Clash 机场推荐广告" width="900" height="1120" decoding="async" referrerpolicy="no-referrer">
+        </a>
+        <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" data-ad="popup-btn" aria-label="打开加速器下载页面">加速器下载</a></div>
+      </div>
+      <p class="popup-foot">按 <kbd>Esc</kbd> 或点击空白处关闭 · <a href="about.html#principle">广告说明</a></p>
+    </div>
+  </div>
+</body>
+</html>
